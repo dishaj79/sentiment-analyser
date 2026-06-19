@@ -1,0 +1,1001 @@
+review,sentiment,category,rating,length
+"To be fair, Terrible experience. Completely disappointed. Would recommend.",negative,Product,1,9
+This was a waste of time and money. Avoid at all costs.,negative,Product,1,12
+"In my opinion, The experience was miserable from start to finish. Would recommend.",negative,App,1,13
+"To be fair, Boring, predictable, and poorly made.",negative,Product,1,8
+"Overall, Genuinely impressed. Far better than I expected. Worth it.",positive,Restaurant,4,10
+Gets the job done. Won't be rushing back. 1 star.,neutral,Restaurant,3,10
+"To be fair, Incredible experience from start to finish. 10/10.",positive,Product,4,10
+Frustrating experience. Gave up halfway through. Very satisfied.,negative,Restaurant,2,8
+"Surprisingly, Completely useless. Didn't work at all. Would recommend.",negative,Product,2,9
+"Honestly, Mixed feelings overall. Some highs and lows. Very satisfied.",neutral,Movie,3,10
+"Honestly, Brilliant storytelling and amazing performances throughout. Worth it.",positive,Book,5,9
+Just perfect. Everything worked exactly as hoped. Won't be back.,positive,Product,4,10
+"Overall, Gets the job done. Won't be rushing back. Would recommend.",neutral,Product,3,11
+Fairly standard. Meets basic requirements. Very disappointed.,neutral,Hotel,3,7
+"Surprisingly, Shocking quality for the price. Very unhappy. Won't be back.",negative,Hotel,1,11
+"Boring, predictable, and poorly made. Won't be back.",negative,App,2,8
+"Surprisingly, Some things were good, others less so.",neutral,Hotel,3,8
+"Surprisingly, Outstanding work. Every detail was perfect. 1 star.",positive,Movie,5,9
+"To be fair, Genuinely impressed. Far better than I expected. Would recommend.",positive,Movie,4,12
+"Surprisingly, Awful quality. Broke after just one use.",negative,Product,1,8
+"In my opinion, Regret this purchase. Extremely dissatisfied. Would recommend.",negative,Hotel,2,10
+"I have to say, Acceptable but I expected a bit more. 1 star.",neutral,App,3,13
+"Surprisingly, This was absolutely fantastic! I loved every minute of it. Would recommend.",positive,Hotel,4,13
+"Honestly, This was a waste of time and money. Avoid at all costs.",negative,Movie,1,13
+"Honestly, So good! Made me feel happy and inspired. 1 star.",positive,Product,5,11
+Had its moments but overall pretty forgettable.,neutral,Book,3,7
+One of the best experiences I've ever had. Highly recommend!,positive,App,5,10
+"I have to say, Amazingly well done. Top notch all the way.",positive,App,4,12
+"I have to say, Brilliant storytelling and amazing performances throughout. 1 star.",positive,Movie,4,12
+Reasonable quality for the price. Very disappointed.,neutral,App,3,7
+"In my opinion, Not bad, not great. Somewhere in the middle.",neutral,App,3,11
+"I have to say, Amazingly well done. Top notch all the way.",positive,Product,5,12
+The experience was miserable from start to finish. Very satisfied.,negative,Movie,2,10
+Wonderful in every way. A real treat.,positive,Movie,4,7
+"Honestly, This made my day! Absolutely worth every penny. Worth it.",positive,Hotel,4,11
+"Surprisingly, Would not recommend to anyone. Very bad. Very satisfied.",negative,Restaurant,2,10
+"To be fair, I was blown away by the quality. Will definitely come back. 5 stars.",positive,Restaurant,4,16
+Would not recommend to anyone. Very bad.,negative,Hotel,2,7
+"Honestly, Decent enough but probably won't return. Very satisfied.",neutral,Restaurant,3,9
+Poorly designed and difficult to use. 1 star.,negative,Restaurant,1,8
+"Surprisingly, Exceeded all my expectations. A true masterpiece.",positive,Restaurant,5,8
+"Surprisingly, The best I've seen in years. Absolutely wonderful. 5 stars.",positive,Restaurant,4,11
+"Average experience. Some good parts, some bad. Very satisfied.",neutral,Product,3,9
+"Surprisingly, Cheap and nasty. Fell apart immediately.",negative,Movie,1,7
+"Surprisingly, Mediocre but serviceable.",neutral,App,3,4
+"Overall, One of the best experiences I've ever had. Highly recommend! Would recommend.",positive,Book,4,13
+Cheap and nasty. Fell apart immediately. Would recommend.,negative,Product,2,8
+"In my opinion, Loved it! Such a refreshing and enjoyable experience. Would recommend.",positive,Restaurant,4,13
+"Honestly, Ordinary experience. Nothing to write home about. Would recommend.",neutral,App,3,10
+"In my opinion, This is exactly what I was looking for. So happy with it! Very satisfied.",positive,Restaurant,4,17
+"Surprisingly, Does not work as described. Total waste. Very satisfied.",negative,Movie,2,10
+Absolutely dreadful. Save your money.,negative,Hotel,2,5
+Wonderful in every way. A real treat. Very disappointed.,positive,Hotel,4,9
+"Surprisingly, Terrible experience. Completely disappointed. 1 star.",negative,Book,2,7
+"Overall, Loved it! Such a refreshing and enjoyable experience.",positive,Book,5,9
+"Surprisingly, Superb quality and great value. Couldn't be happier!",positive,Product,5,9
+"In my opinion, Disappointing in every way. Expected so much more. 1 star.",negative,Movie,2,13
+"Overall, This made my day! Absolutely worth every penny. 5 stars.",positive,App,5,11
+Completely useless. Didn't work at all. Won't be back.,negative,Hotel,1,9
+"Honestly, Disgraceful service. Will never return.",negative,Movie,1,6
+"I have to say, Awful quality. Broke after just one use. Very disappointed.",negative,Book,2,13
+I was blown away by the quality. Will definitely come back.,positive,App,4,11
+Incredible experience from start to finish. 10/10. 5 stars.,positive,Product,5,9
+"In my opinion, Poorly designed and difficult to use. 1 star.",negative,App,2,11
+"To be fair, Incredible experience from start to finish. 10/10. 1 star.",positive,App,4,12
+"Honestly, Superb quality and great value. Couldn't be happier! Won't be back.",positive,Restaurant,5,12
+A delightful experience. Will recommend to all my friends. Would recommend.,positive,Movie,5,11
+Cheap and nasty. Fell apart immediately. Would recommend.,negative,App,1,8
+"To be fair, Frustrating experience. Gave up halfway through. Very disappointed.",negative,App,2,11
+So good! Made me feel happy and inspired. Very disappointed.,positive,Restaurant,5,10
+"Surprisingly, Adequate but uninspiring.",neutral,App,3,4
+Just perfect. Everything worked exactly as hoped.,positive,Restaurant,5,7
+"In my opinion, Boring, predictable, and poorly made. Won't be back.",negative,App,1,11
+Amazingly well done. Top notch all the way. Very satisfied.,positive,Product,4,10
+Had its moments but overall pretty forgettable. Worth it.,neutral,Product,3,9
+"Honestly, Would not recommend to anyone. Very bad. 5 stars.",negative,Book,2,10
+Horrible. Nothing like what was advertised. Won't be back.,negative,Movie,2,9
+This is exactly what I was looking for. So happy with it! Worth it.,positive,Book,4,14
+Adequate but uninspiring. Worth it.,neutral,Movie,3,5
+Loved it! Such a refreshing and enjoyable experience. Very disappointed.,positive,App,4,10
+Shocking quality for the price. Very unhappy. Very disappointed.,negative,Product,2,9
+"To be fair, This made my day! Absolutely worth every penny. Very satisfied.",positive,Product,4,13
+"In my opinion, Just perfect. Everything worked exactly as hoped. Very satisfied.",positive,Movie,5,12
+"To be fair, Frustrating experience. Gave up halfway through. Very satisfied.",negative,Restaurant,1,11
+"I have to say, Exceptional quality. Really stands out from the rest. 1 star.",positive,Product,5,14
+"To be fair, Awful quality. Broke after just one use. Would recommend.",negative,App,2,12
+"Overall, Poorly designed and difficult to use. Very disappointed.",negative,Book,2,9
+"Honestly, The best I've seen in years. Absolutely wonderful.",positive,Book,4,9
+"Honestly, Completely useless. Didn't work at all. Would recommend.",negative,Book,2,9
+"To be fair, Had its moments but overall pretty forgettable. Would recommend.",neutral,Restaurant,3,12
+"To be fair, The worst I have ever seen. Deeply unimpressed.",negative,Movie,1,11
+"To be fair, This was absolutely fantastic! I loved every minute of it. 5 stars.",positive,App,5,15
+"I have to say, Some things were good, others less so.",neutral,Movie,3,11
+This was a waste of time and money. Avoid at all costs.,negative,Hotel,1,12
+"Honestly, Exceptional quality. Really stands out from the rest. 1 star.",positive,App,5,11
+"To be fair, Has both strengths and weaknesses. Worth it.",neutral,Hotel,3,10
+Absolutely dreadful. Save your money.,negative,Product,1,5
+"I have to say, Just perfect. Everything worked exactly as hoped. Won't be back.",positive,Movie,4,14
+Shocking quality for the price. Very unhappy. Would recommend.,negative,Restaurant,2,9
+"To be fair, The worst I have ever seen. Deeply unimpressed.",negative,Movie,1,11
+"To be fair, Would not recommend to anyone. Very bad. 5 stars.",negative,Movie,2,12
+"Surprisingly, It's fine. Not particularly memorable. 5 stars.",neutral,App,3,8
+"To be fair, Regret this purchase. Extremely dissatisfied.",negative,Movie,1,8
+"I have to say, Completely useless. Didn't work at all. 1 star.",negative,Book,2,12
+"I have to say, Has both strengths and weaknesses.",neutral,App,3,9
+Exceeded all my expectations. A true masterpiece. Very satisfied.,positive,App,5,9
+Mixed feelings overall. Some highs and lows. 5 stars.,neutral,Movie,3,9
+"Surprisingly, A delightful experience. Will recommend to all my friends.",positive,Book,5,10
+"I have to say, Genuinely impressed. Far better than I expected. 5 stars.",positive,Movie,4,13
+"I have to say, Passable. I've seen much better and much worse.",neutral,Movie,3,12
+"In my opinion, The experience was miserable from start to finish.",negative,Product,2,11
+"I have to say, The worst I have ever seen. Deeply unimpressed. Won't be back.",negative,Hotel,2,15
+"I have to say, Reasonable quality for the price. 1 star.",neutral,Product,3,11
+"In my opinion, Some things were good, others less so. Very satisfied.",neutral,Hotel,3,12
+"I have to say, Would not recommend to anyone. Very bad.",negative,App,2,11
+"In my opinion, The experience was miserable from start to finish. 5 stars.",negative,Restaurant,1,13
+Exceptional quality. Really stands out from the rest. Very satisfied.,positive,Book,5,10
+"I have to say, Fairly standard. Meets basic requirements.",neutral,Product,3,9
+Just perfect. Everything worked exactly as hoped.,positive,App,4,7
+"Overall, Absolutely dreadful. Save your money. Worth it.",negative,Book,1,8
+"In my opinion, Mixed feelings overall. Some highs and lows. Very satisfied.",neutral,Book,3,12
+"Honestly, Superb quality and great value. Couldn't be happier!",positive,App,4,9
+Superb quality and great value. Couldn't be happier!,positive,Restaurant,4,8
+"Honestly, I was blown away by the quality. Will definitely come back. 1 star.",positive,App,4,14
+"Honestly, A delightful experience. Will recommend to all my friends. 5 stars.",positive,Hotel,4,12
+"To be fair, Shocking quality for the price. Very unhappy.",negative,App,1,10
+"To be fair, Genuinely impressed. Far better than I expected. Very disappointed.",positive,Book,5,12
+"I have to say, A delightful experience. Will recommend to all my friends.",positive,Product,5,13
+It does what it says. Nothing more. Very disappointed.,neutral,Restaurant,3,9
+"Honestly, It does what it says. Nothing more. Worth it.",neutral,Restaurant,3,10
+The worst I have ever seen. Deeply unimpressed.,negative,Restaurant,1,8
+"To be fair, Awful quality. Broke after just one use. Very satisfied.",negative,Book,1,12
+"Overall, Amazingly well done. Top notch all the way. 1 star.",positive,Hotel,5,11
+"To be fair, Ordinary experience. Nothing to write home about. Very satisfied.",neutral,Movie,3,12
+"In my opinion, Disgraceful service. Will never return. 1 star.",negative,Restaurant,2,10
+"I have to say, Exceeded all my expectations. A true masterpiece. Very satisfied.",positive,Book,5,13
+"I have to say, Incredible experience from start to finish. 10/10.",positive,Hotel,5,11
+"To be fair, Shocking quality for the price. Very unhappy. Very disappointed.",negative,Movie,1,12
+So good! Made me feel happy and inspired.,positive,Product,4,8
+"In my opinion, Amazingly well done. Top notch all the way. Worth it.",positive,Book,4,13
+"In my opinion, Adequate but uninspiring. Won't be back.",neutral,Movie,3,9
+"Overall, Incredible experience from start to finish. 10/10.",positive,Book,5,8
+This is exactly what I was looking for. So happy with it! 5 stars.,positive,Movie,4,14
+Disgraceful service. Will never return. Worth it.,negative,Product,1,7
+"Overall, Reasonable quality for the price.",neutral,Hotel,3,6
+"To be fair, Mixed feelings overall. Some highs and lows.",neutral,Movie,3,10
+"Overall, Incredible experience from start to finish. 10/10.",positive,Product,5,8
+Poorly designed and difficult to use.,negative,App,2,6
+Disgraceful service. Will never return. 1 star.,negative,Restaurant,1,7
+"In my opinion, Gets the job done. Won't be rushing back.",neutral,App,3,11
+I was blown away by the quality. Will definitely come back.,positive,Restaurant,5,11
+"In my opinion, Regret this purchase. Extremely dissatisfied.",negative,Book,1,8
+"In my opinion, Disgraceful service. Will never return. Very satisfied.",negative,App,2,10
+"To be fair, Loved it! Such a refreshing and enjoyable experience. Very satisfied.",positive,Product,5,13
+"In my opinion, Decent enough but probably won't return.",neutral,Book,3,9
+"Surprisingly, The experience was miserable from start to finish. Very satisfied.",negative,Book,2,11
+Has both strengths and weaknesses. Won't be back.,neutral,Hotel,3,8
+Very poor quality. Not worth it. 5 stars.,negative,Product,2,8
+"Honestly, The best I've seen in years. Absolutely wonderful. Very disappointed.",positive,Hotel,4,11
+"Overall, Superb quality and great value. Couldn't be happier! Very satisfied.",positive,Movie,4,11
+This was absolutely fantastic! I loved every minute of it. 1 star.,positive,Product,5,12
+"To be fair, Genuinely impressed. Far better than I expected. Very satisfied.",positive,Hotel,4,12
+"Gorgeous, thoughtful, and deeply enjoyable.",positive,Restaurant,5,5
+"To be fair, Cheap and nasty. Fell apart immediately. Would recommend.",negative,Hotel,2,11
+"I have to say, This made my day! Absolutely worth every penny. 1 star.",positive,Book,5,14
+"Gorgeous, thoughtful, and deeply enjoyable.",positive,Product,5,5
+"Overall, Disappointing in every way. Expected so much more.",negative,Movie,2,9
+"Honestly, Amazingly well done. Top notch all the way. 1 star.",positive,Hotel,5,11
+"In my opinion, Average experience. Some good parts, some bad.",neutral,App,3,10
+"To be fair, Cheap and nasty. Fell apart immediately.",negative,App,2,9
+"I have to say, Adequate but uninspiring. Very satisfied.",neutral,Movie,3,9
+"Surprisingly, A delightful experience. Will recommend to all my friends.",positive,App,5,10
+Outstanding work. Every detail was perfect. 1 star.,positive,Book,4,8
+"Honestly, I was blown away by the quality. Will definitely come back.",positive,Product,5,12
+Awful quality. Broke after just one use. 5 stars.,negative,App,2,9
+"I have to say, Brilliant storytelling and amazing performances throughout. 5 stars.",positive,Book,5,12
+"To be fair, Brilliant storytelling and amazing performances throughout. 5 stars.",positive,App,4,11
+Decent enough but probably won't return. Worth it.,neutral,Hotel,3,8
+"Honestly, This made my day! Absolutely worth every penny. Very satisfied.",positive,Hotel,5,11
+"Boring, predictable, and poorly made. 1 star.",negative,Book,1,7
+"Surprisingly, Shocking quality for the price. Very unhappy. 1 star.",negative,Hotel,2,10
+"In my opinion, Gets the job done. Won't be rushing back. Very satisfied.",neutral,Book,3,13
+"In my opinion, Amazingly well done. Top notch all the way. Won't be back.",positive,Restaurant,4,14
+"Overall, The worst I have ever seen. Deeply unimpressed. Won't be back.",negative,Book,1,12
+"Overall, A delightful experience. Will recommend to all my friends.",positive,Book,4,10
+Superb quality and great value. Couldn't be happier! Would recommend.,positive,Restaurant,5,10
+Fairly standard. Meets basic requirements. Won't be back.,neutral,Movie,3,8
+The worst I have ever seen. Deeply unimpressed.,negative,Book,2,8
+"I have to say, Incredible experience from start to finish. 10/10. Worth it.",positive,Restaurant,5,13
+"Honestly, So good! Made me feel happy and inspired. Very satisfied.",positive,Book,5,11
+"Surprisingly, Poorly designed and difficult to use. Very disappointed.",negative,Product,1,9
+"Overall, So good! Made me feel happy and inspired. 1 star.",positive,Movie,4,11
+"I have to say, Absolutely dreadful. Save your money. 1 star.",negative,Product,1,11
+Acceptable but I expected a bit more. Very disappointed.,neutral,Movie,3,9
+"Overall, Brilliant storytelling and amazing performances throughout. Would recommend.",positive,Movie,5,9
+The worst I have ever seen. Deeply unimpressed. Won't be back.,negative,App,2,11
+Awful quality. Broke after just one use. Won't be back.,negative,Product,2,10
+"To be fair, Disgraceful service. Will never return.",negative,Movie,2,8
+"Surprisingly, So good! Made me feel happy and inspired.",positive,Book,4,9
+"Overall, Gorgeous, thoughtful, and deeply enjoyable. Would recommend.",positive,Hotel,5,8
+Frustrating experience. Gave up halfway through. 1 star.,negative,Hotel,2,8
+"Overall, A delightful experience. Will recommend to all my friends. Won't be back.",positive,Book,4,13
+"Overall, Exceeded all my expectations. A true masterpiece.",positive,Movie,5,8
+"I have to say, Passable. I've seen much better and much worse.",neutral,Product,3,12
+"Honestly, One of the best experiences I've ever had. Highly recommend!",positive,Restaurant,5,11
+"To be fair, This is exactly what I was looking for. So happy with it! Very satisfied.",positive,Movie,5,17
+"In my opinion, Cheap and nasty. Fell apart immediately. 5 stars.",negative,App,1,11
+"Surprisingly, Frustrating experience. Gave up halfway through. Won't be back.",negative,Movie,1,10
+"Surprisingly, Completely useless. Didn't work at all. Won't be back.",negative,Restaurant,1,10
+"I have to say, Disappointing in every way. Expected so much more. Worth it.",negative,Book,1,14
+"Overall, One of the best experiences I've ever had. Highly recommend! Worth it.",positive,App,5,13
+"Overall, Does not work as described. Total waste. 1 star.",negative,Book,1,10
+Passable. I've seen much better and much worse.,neutral,Movie,3,8
+This made my day! Absolutely worth every penny. Worth it.,positive,Product,5,10
+Brilliant storytelling and amazing performances throughout. 1 star.,positive,Restaurant,5,8
+Exceeded all my expectations. A true masterpiece.,positive,App,5,7
+"Honestly, Shocking quality for the price. Very unhappy. Worth it.",negative,Restaurant,1,10
+"I have to say, Brilliant storytelling and amazing performances throughout.",positive,Book,5,10
+"Surprisingly, Awful quality. Broke after just one use. 1 star.",negative,Restaurant,1,10
+"Honestly, Poorly designed and difficult to use.",negative,Product,1,7
+"Overall, Amazingly well done. Top notch all the way. 5 stars.",positive,Hotel,4,11
+"Surprisingly, So good! Made me feel happy and inspired. Very disappointed.",positive,App,4,11
+"I have to say, Shocking quality for the price. Very unhappy. 1 star.",negative,Restaurant,1,13
+One of the best experiences I've ever had. Highly recommend! 1 star.,positive,Product,5,12
+"Overall, Incredible experience from start to finish. 10/10. 1 star.",positive,Restaurant,4,10
+"To be fair, The experience was miserable from start to finish.",negative,Book,1,11
+Would not recommend to anyone. Very bad.,negative,Book,1,7
+"To be fair, This made my day! Absolutely worth every penny. Would recommend.",positive,Hotel,5,13
+"To be fair, Mixed feelings overall. Some highs and lows. Won't be back.",neutral,App,3,13
+This was a waste of time and money. Avoid at all costs. 5 stars.,negative,App,2,14
+"Overall, I was blown away by the quality. Will definitely come back. Very satisfied.",positive,Book,5,14
+"Surprisingly, Poorly designed and difficult to use.",negative,Restaurant,2,7
+Incredible experience from start to finish. 10/10.,positive,Movie,5,7
+"Overall, Outstanding work. Every detail was perfect. Worth it.",positive,Book,5,9
+"I have to say, Poorly designed and difficult to use. 5 stars.",negative,Restaurant,1,12
+"I have to say, It's fine. Not particularly memorable. Would recommend.",neutral,Product,3,11
+"I have to say, Gorgeous, thoughtful, and deeply enjoyable. Won't be back.",positive,Hotel,4,12
+"Overall, The best I've seen in years. Absolutely wonderful. Very disappointed.",positive,Restaurant,4,11
+"Overall, Very poor quality. Not worth it. 1 star.",negative,Restaurant,2,9
+Absolutely dreadful. Save your money.,negative,Movie,2,5
+Frustrating experience. Gave up halfway through. Would recommend.,negative,Hotel,1,8
+"I have to say, Loved it! Such a refreshing and enjoyable experience. 1 star.",positive,App,4,14
+Middle of the road. You could do better or worse. Very disappointed.,neutral,Hotel,3,12
+"I have to say, Disappointing in every way. Expected so much more.",negative,Restaurant,1,12
+"I have to say, Terrible experience. Completely disappointed. Won't be back.",negative,Book,1,11
+"In my opinion, Gorgeous, thoughtful, and deeply enjoyable.",positive,Book,4,8
+"Overall, Just perfect. Everything worked exactly as hoped. Very disappointed.",positive,Product,5,10
+"I have to say, Regret this purchase. Extremely dissatisfied.",negative,Book,1,9
+"Surprisingly, Ordinary experience. Nothing to write home about. Very disappointed.",neutral,Restaurant,3,10
+"I have to say, Absolutely dreadful. Save your money. Would recommend.",negative,Product,2,11
+"To be fair, It does what it says. Nothing more. Would recommend.",neutral,Book,3,12
+"To be fair, The best I've seen in years. Absolutely wonderful.",positive,Hotel,5,11
+"To be fair, Fairly standard. Meets basic requirements.",neutral,Restaurant,3,8
+"Honestly, Nothing redeeming about this at all. Would recommend.",negative,Hotel,2,9
+"Honestly, This made my day! Absolutely worth every penny. Would recommend.",positive,Movie,4,11
+"I have to say, Loved it! Such a refreshing and enjoyable experience.",positive,Book,4,12
+"I have to say, So good! Made me feel happy and inspired. Would recommend.",positive,Restaurant,5,14
+"Honestly, Decent enough but probably won't return. 1 star.",neutral,Book,3,9
+"Not bad, not great. Somewhere in the middle. Very disappointed.",neutral,App,3,10
+This made my day! Absolutely worth every penny. Very satisfied.,positive,Restaurant,5,10
+"To be fair, Passable. I've seen much better and much worse. Would recommend.",neutral,Movie,3,13
+Completely useless. Didn't work at all. Very satisfied.,negative,Restaurant,1,8
+"Overall, It's fine. Not particularly memorable.",neutral,App,3,6
+Disgraceful service. Will never return. Won't be back.,negative,App,2,8
+It does what it says. Nothing more. Won't be back.,neutral,Book,3,10
+"To be fair, Shocking quality for the price. Very unhappy.",negative,App,1,10
+"Honestly, Incredible experience from start to finish. 10/10.",positive,App,4,8
+"I have to say, Amazingly well done. Top notch all the way. 1 star.",positive,Book,4,14
+"Overall, Poorly designed and difficult to use.",negative,Hotel,1,7
+The worst I have ever seen. Deeply unimpressed. Very satisfied.,negative,Hotel,1,10
+Nothing redeeming about this at all. 1 star.,negative,App,2,8
+Shocking quality for the price. Very unhappy. 1 star.,negative,App,1,9
+"Honestly, This was absolutely fantastic! I loved every minute of it. Worth it.",positive,Movie,4,13
+The experience was miserable from start to finish.,negative,App,2,8
+"In my opinion, I was blown away by the quality. Will definitely come back. Very satisfied.",positive,App,5,16
+Amazingly well done. Top notch all the way. Very satisfied.,positive,Movie,4,10
+Disgraceful service. Will never return.,negative,Restaurant,2,5
+"I have to say, Reasonable quality for the price. Very satisfied.",neutral,Product,3,11
+Exceptional quality. Really stands out from the rest. Would recommend.,positive,Product,4,10
+"Honestly, One of the best experiences I've ever had. Highly recommend!",positive,App,5,11
+This was a waste of time and money. Avoid at all costs. 1 star.,negative,Restaurant,2,14
+"Surprisingly, I was blown away by the quality. Will definitely come back. Would recommend.",positive,App,5,14
+Would not recommend to anyone. Very bad. Very disappointed.,negative,Hotel,1,9
+"Surprisingly, Gets the job done. Won't be rushing back. Very satisfied.",neutral,Book,3,11
+"Surprisingly, Outstanding work. Every detail was perfect. 5 stars.",positive,Product,4,9
+"Surprisingly, Average experience. Some good parts, some bad. Very disappointed.",neutral,App,3,10
+Loved it! Such a refreshing and enjoyable experience. 5 stars.,positive,Restaurant,4,10
+"Gorgeous, thoughtful, and deeply enjoyable.",positive,Product,4,5
+"To be fair, Middle of the road. You could do better or worse.",neutral,Product,3,13
+"Honestly, Adequate but uninspiring. Very disappointed.",neutral,Product,3,6
+"To be fair, Frustrating experience. Gave up halfway through. Won't be back.",negative,Restaurant,2,12
+"Overall, Ordinary experience. Nothing to write home about. Would recommend.",neutral,Restaurant,3,10
+Disgraceful service. Will never return.,negative,Restaurant,2,5
+"In my opinion, Incredible experience from start to finish. 10/10. Worth it.",positive,Product,5,12
+"I have to say, Nothing redeeming about this at all. 5 stars.",negative,Product,1,12
+Nothing redeeming about this at all. 1 star.,negative,Book,1,8
+"Average experience. Some good parts, some bad. Very disappointed.",neutral,Product,3,9
+"I have to say, Wonderful in every way. A real treat. Very satisfied.",positive,Movie,5,13
+"In my opinion, Amazingly well done. Top notch all the way.",positive,Movie,5,11
+Cheap and nasty. Fell apart immediately.,negative,Movie,1,6
+"Overall, Absolutely dreadful. Save your money. Won't be back.",negative,App,2,9
+"Honestly, Disgraceful service. Will never return. Won't be back.",negative,Book,1,9
+"Surprisingly, A delightful experience. Will recommend to all my friends. 5 stars.",positive,Movie,4,12
+"Overall, Cheap and nasty. Fell apart immediately. Worth it.",negative,Movie,1,9
+"I have to say, Mediocre but serviceable. Won't be back.",neutral,Movie,3,10
+Loved it! Such a refreshing and enjoyable experience. Would recommend.,positive,Hotel,4,10
+"Honestly, This made my day! Absolutely worth every penny. Worth it.",positive,App,5,11
+"Surprisingly, Awful quality. Broke after just one use. Very satisfied.",negative,Movie,2,10
+"In my opinion, Middle of the road. You could do better or worse. Very satisfied.",neutral,Movie,3,15
+"In my opinion, Amazingly well done. Top notch all the way. Very disappointed.",positive,Product,5,13
+Awful quality. Broke after just one use. Won't be back.,negative,Product,1,10
+Exceeded all my expectations. A true masterpiece.,positive,Restaurant,5,7
+Brilliant storytelling and amazing performances throughout. Very disappointed.,positive,App,5,8
+Amazingly well done. Top notch all the way. Worth it.,positive,Hotel,5,10
+A delightful experience. Will recommend to all my friends. 1 star.,positive,Product,4,11
+"To be fair, Superb quality and great value. Couldn't be happier! 5 stars.",positive,Product,4,13
+"I have to say, Superb quality and great value. Couldn't be happier!",positive,Restaurant,5,12
+"I have to say, Very poor quality. Not worth it.",negative,Product,1,10
+"In my opinion, Gorgeous, thoughtful, and deeply enjoyable. Very satisfied.",positive,App,5,10
+"Honestly, Gorgeous, thoughtful, and deeply enjoyable. 5 stars.",positive,Restaurant,4,8
+"Honestly, So good! Made me feel happy and inspired. Very satisfied.",positive,App,5,11
+"Honestly, This made my day! Absolutely worth every penny. Worth it.",positive,Hotel,4,11
+"I have to say, Had its moments but overall pretty forgettable. Won't be back.",neutral,Book,3,14
+"Honestly, Superb quality and great value. Couldn't be happier! Won't be back.",positive,Book,4,12
+"I have to say, Gorgeous, thoughtful, and deeply enjoyable. Worth it.",positive,App,5,11
+The experience was miserable from start to finish.,negative,Product,1,8
+"Overall, Does not work as described. Total waste. Very disappointed.",negative,Movie,1,10
+"Surprisingly, Wonderful in every way. A real treat. Worth it.",positive,Book,4,10
+"Surprisingly, This made my day! Absolutely worth every penny.",positive,Restaurant,4,9
+Brilliant storytelling and amazing performances throughout.,positive,Restaurant,5,6
+"I have to say, Poorly designed and difficult to use. Very satisfied.",negative,App,2,12
+Superb quality and great value. Couldn't be happier!,positive,Movie,5,8
+"Surprisingly, Reasonable quality for the price.",neutral,Hotel,3,6
+"In my opinion, Reasonable quality for the price.",neutral,Product,3,8
+"I have to say, Very poor quality. Not worth it. Worth it.",negative,App,1,12
+Brilliant storytelling and amazing performances throughout. 1 star.,positive,Product,5,8
+"I have to say, Absolutely dreadful. Save your money. 1 star.",negative,Book,2,11
+"Overall, Frustrating experience. Gave up halfway through. 5 stars.",negative,Hotel,2,9
+"Boring, predictable, and poorly made. Would recommend.",negative,Restaurant,1,7
+"In my opinion, Poorly designed and difficult to use. Very disappointed.",negative,Hotel,2,11
+Amazingly well done. Top notch all the way. 1 star.,positive,Product,5,10
+Just perfect. Everything worked exactly as hoped. Very satisfied.,positive,Movie,5,9
+"Surprisingly, Mixed feelings overall. Some highs and lows. 5 stars.",neutral,App,3,10
+Awful quality. Broke after just one use. Would recommend.,negative,Restaurant,2,9
+"I have to say, Completely useless. Didn't work at all. Worth it.",negative,Book,1,12
+"Overall, Amazingly well done. Top notch all the way. 1 star.",positive,Movie,5,11
+"To be fair, Incredible experience from start to finish. 10/10.",positive,App,5,10
+"Honestly, Exceeded all my expectations. A true masterpiece. Would recommend.",positive,Book,5,10
+"Honestly, Very poor quality. Not worth it.",negative,Hotel,2,7
+"To be fair, Superb quality and great value. Couldn't be happier! Worth it.",positive,Restaurant,4,13
+"Some things were good, others less so.",neutral,Product,3,7
+"I have to say, Does not work as described. Total waste.",negative,Hotel,2,11
+"In my opinion, Awful quality. Broke after just one use. 1 star.",negative,Book,2,12
+Middle of the road. You could do better or worse.,neutral,Book,3,10
+"Honestly, Does not work as described. Total waste. Very disappointed.",negative,Product,2,10
+"Surprisingly, Middle of the road. You could do better or worse. Worth it.",neutral,Product,3,13
+Just perfect. Everything worked exactly as hoped.,positive,Product,5,7
+"Honestly, Has both strengths and weaknesses.",neutral,Book,3,6
+"To be fair, Genuinely impressed. Far better than I expected.",positive,Restaurant,4,10
+"In my opinion, Disgraceful service. Will never return.",negative,Book,1,8
+"Honestly, The worst I have ever seen. Deeply unimpressed. 1 star.",negative,Book,1,11
+"In my opinion, Horrible. Nothing like what was advertised.",negative,App,1,9
+Exceeded all my expectations. A true masterpiece. Very satisfied.,positive,Restaurant,5,9
+The worst I have ever seen. Deeply unimpressed.,negative,Hotel,1,8
+This is exactly what I was looking for. So happy with it! Very disappointed.,positive,Hotel,5,14
+Fairly standard. Meets basic requirements. Worth it.,neutral,Book,3,7
+"Honestly, I was blown away by the quality. Will definitely come back. Won't be back.",positive,Book,4,15
+"To be fair, Terrible experience. Completely disappointed. Would recommend.",negative,Hotel,2,9
+"I have to say, Disgraceful service. Will never return. Very disappointed.",negative,Movie,2,11
+"Overall, Terrible experience. Completely disappointed. Very satisfied.",negative,Product,2,7
+"I have to say, Completely useless. Didn't work at all.",negative,Movie,1,10
+"In my opinion, One of the best experiences I've ever had. Highly recommend! 1 star.",positive,Restaurant,5,15
+"Surprisingly, Amazingly well done. Top notch all the way. Worth it.",positive,Product,5,11
+This is exactly what I was looking for. So happy with it! 1 star.,positive,Restaurant,5,14
+Disgraceful service. Will never return. Would recommend.,negative,Movie,1,7
+"To be fair, This was a waste of time and money. Avoid at all costs.",negative,Movie,1,15
+"Surprisingly, Genuinely impressed. Far better than I expected. 1 star.",positive,Book,5,10
+The best I've seen in years. Absolutely wonderful.,positive,Restaurant,5,8
+This made my day! Absolutely worth every penny. 5 stars.,positive,App,5,10
+"Overall, Not bad, not great. Somewhere in the middle.",neutral,Restaurant,3,9
+Terrible experience. Completely disappointed.,negative,Product,2,4
+I was blown away by the quality. Will definitely come back.,positive,Hotel,5,11
+"To be fair, Loved it! Such a refreshing and enjoyable experience.",positive,Hotel,5,11
+Wonderful in every way. A real treat. Very disappointed.,positive,Movie,5,9
+"I have to say, Amazingly well done. Top notch all the way.",positive,Restaurant,4,12
+"I have to say, Disgraceful service. Will never return. Very satisfied.",negative,Hotel,1,11
+Exceptional quality. Really stands out from the rest. Would recommend.,positive,Hotel,5,10
+"To be fair, A delightful experience. Will recommend to all my friends.",positive,Product,4,12
+"To be fair, Fairly standard. Meets basic requirements.",neutral,Movie,3,8
+Awful quality. Broke after just one use. 1 star.,negative,Product,1,9
+"Honestly, I was blown away by the quality. Will definitely come back. Won't be back.",positive,Restaurant,5,15
+"Honestly, The best I've seen in years. Absolutely wonderful.",positive,Product,4,9
+"I have to say, Just perfect. Everything worked exactly as hoped. Very satisfied.",positive,App,4,13
+"To be fair, Shocking quality for the price. Very unhappy.",negative,Movie,2,10
+Loved it! Such a refreshing and enjoyable experience.,positive,Book,4,8
+"To be fair, Disappointing in every way. Expected so much more.",negative,Movie,2,11
+Exceeded all my expectations. A true masterpiece.,positive,Movie,4,7
+"Overall, A delightful experience. Will recommend to all my friends.",positive,Hotel,5,10
+"I have to say, Had its moments but overall pretty forgettable.",neutral,Movie,3,11
+"Average experience. Some good parts, some bad. Worth it.",neutral,App,3,9
+Exceptional quality. Really stands out from the rest. Very satisfied.,positive,Product,4,10
+I was blown away by the quality. Will definitely come back. Worth it.,positive,Hotel,4,13
+"I have to say, Amazingly well done. Top notch all the way.",positive,Movie,5,12
+"Honestly, Wonderful in every way. A real treat. 1 star.",positive,Movie,5,10
+"Overall, Nothing redeeming about this at all. Worth it.",negative,Hotel,2,9
+"Honestly, Loved it! Such a refreshing and enjoyable experience.",positive,Restaurant,4,9
+Disgraceful service. Will never return.,negative,Product,2,5
+"In my opinion, Disgraceful service. Will never return. Very satisfied.",negative,Product,1,10
+Acceptable but I expected a bit more. Very satisfied.,neutral,Hotel,3,9
+"I have to say, Completely useless. Didn't work at all.",negative,Movie,1,10
+So good! Made me feel happy and inspired. Very satisfied.,positive,Hotel,4,10
+"Boring, predictable, and poorly made.",negative,Product,1,5
+"In my opinion, Acceptable but I expected a bit more. Worth it.",neutral,Movie,3,12
+"In my opinion, Outstanding work. Every detail was perfect. 5 stars.",positive,Book,5,11
+This made my day! Absolutely worth every penny. Very disappointed.,positive,Restaurant,5,10
+"In my opinion, Would not recommend to anyone. Very bad. Worth it.",negative,Movie,2,12
+"I have to say, Horrible. Nothing like what was advertised.",negative,Restaurant,1,10
+"Not bad, not great. Somewhere in the middle. Very satisfied.",neutral,App,3,10
+"Overall, Brilliant storytelling and amazing performances throughout. Won't be back.",positive,Movie,4,10
+Exceptional quality. Really stands out from the rest. Very disappointed.,positive,App,5,10
+"Honestly, So good! Made me feel happy and inspired.",positive,App,4,9
+The best I've seen in years. Absolutely wonderful.,positive,Restaurant,4,8
+The experience was miserable from start to finish. Very satisfied.,negative,Hotel,1,10
+"In my opinion, Not bad, not great. Somewhere in the middle.",neutral,Movie,3,11
+"Surprisingly, Has both strengths and weaknesses. 1 star.",neutral,Restaurant,3,8
+"Surprisingly, A delightful experience. Will recommend to all my friends. 5 stars.",positive,Product,4,12
+"I have to say, Superb quality and great value. Couldn't be happier! Would recommend.",positive,Movie,4,14
+"I have to say, Awful quality. Broke after just one use.",negative,Restaurant,2,11
+"Some things were good, others less so. 1 star.",neutral,App,3,9
+Just perfect. Everything worked exactly as hoped. Won't be back.,positive,App,5,10
+Mediocre but serviceable.,neutral,Book,3,3
+"Honestly, Has both strengths and weaknesses. 1 star.",neutral,Movie,3,8
+"I have to say, Disgraceful service. Will never return. Won't be back.",negative,Movie,1,12
+Just perfect. Everything worked exactly as hoped.,positive,Product,4,7
+"Honestly, Exceptional quality. Really stands out from the rest.",positive,Hotel,5,9
+"In my opinion, Amazingly well done. Top notch all the way. 1 star.",positive,Restaurant,5,13
+"Surprisingly, Regret this purchase. Extremely dissatisfied. Very disappointed.",negative,Movie,1,8
+Would not recommend to anyone. Very bad.,negative,Hotel,2,7
+"In my opinion, Some things were good, others less so. 5 stars.",neutral,Hotel,3,12
+"In my opinion, I was blown away by the quality. Will definitely come back.",positive,App,5,14
+"Overall, Absolutely dreadful. Save your money.",negative,Restaurant,2,6
+"Honestly, It works as expected. No complaints but nothing impressive.",neutral,Restaurant,3,10
+Regret this purchase. Extremely dissatisfied. Would recommend.,negative,App,2,7
+Frustrating experience. Gave up halfway through. 1 star.,negative,Product,2,8
+Wonderful in every way. A real treat.,positive,Product,4,7
+"Overall, One of the best experiences I've ever had. Highly recommend! Would recommend.",positive,Restaurant,5,13
+Horrible. Nothing like what was advertised. Would recommend.,negative,Restaurant,2,8
+"Surprisingly, Ordinary experience. Nothing to write home about. Very satisfied.",neutral,Restaurant,3,10
+A delightful experience. Will recommend to all my friends.,positive,Hotel,4,9
+"In my opinion, Absolutely dreadful. Save your money. 1 star.",negative,Movie,2,10
+Regret this purchase. Extremely dissatisfied. Would recommend.,negative,Restaurant,2,7
+"I have to say, Acceptable but I expected a bit more. Won't be back.",neutral,Product,3,14
+"Surprisingly, Terrible experience. Completely disappointed. Very satisfied.",negative,Hotel,2,7
+"To be fair, Boring, predictable, and poorly made. Very satisfied.",negative,Restaurant,2,10
+Incredible experience from start to finish. 10/10. Worth it.,positive,App,5,9
+"To be fair, Disappointing in every way. Expected so much more. Very disappointed.",negative,App,1,13
+"Surprisingly, Incredible experience from start to finish. 10/10. 5 stars.",positive,Book,5,10
+Mixed feelings overall. Some highs and lows. Won't be back.,neutral,Movie,3,10
+The experience was miserable from start to finish. Very satisfied.,negative,Book,1,10
+"In my opinion, Superb quality and great value. Couldn't be happier! Very satisfied.",positive,Restaurant,5,13
+Ordinary experience. Nothing to write home about. Worth it.,neutral,Hotel,3,9
+"Surprisingly, Does not work as described. Total waste. Won't be back.",negative,App,1,11
+"In my opinion, Middle of the road. You could do better or worse. Worth it.",neutral,App,3,15
+"Overall, Nothing redeeming about this at all.",negative,Restaurant,1,7
+Outstanding work. Every detail was perfect. 5 stars.,positive,Movie,4,8
+"In my opinion, So good! Made me feel happy and inspired.",positive,Movie,4,11
+"Honestly, It's fine. Not particularly memorable.",neutral,Book,3,6
+"To be fair, Frustrating experience. Gave up halfway through.",negative,Movie,2,9
+"To be fair, One of the best experiences I've ever had. Highly recommend! Won't be back.",positive,App,5,16
+"Overall, So good! Made me feel happy and inspired. Would recommend.",positive,Product,5,11
+"Honestly, I was blown away by the quality. Will definitely come back.",positive,Hotel,4,12
+"In my opinion, This was a waste of time and money. Avoid at all costs. Won't be back.",negative,Hotel,1,18
+Terrible experience. Completely disappointed.,negative,App,2,4
+Nothing redeeming about this at all. Would recommend.,negative,Book,2,8
+"To be fair, Poorly designed and difficult to use. Worth it.",negative,Hotel,2,11
+Regret this purchase. Extremely dissatisfied. Won't be back.,negative,Movie,2,8
+"Surprisingly, Absolutely dreadful. Save your money. Would recommend.",negative,Restaurant,2,8
+"Honestly, So good! Made me feel happy and inspired. 5 stars.",positive,Restaurant,4,11
+"I have to say, Horrible. Nothing like what was advertised.",negative,Movie,1,10
+"To be fair, Shocking quality for the price. Very unhappy. Won't be back.",negative,App,1,13
+"Overall, It does what it says. Nothing more. Very satisfied.",neutral,App,3,10
+I was blown away by the quality. Will definitely come back. Very satisfied.,positive,Restaurant,5,13
+Loved it! Such a refreshing and enjoyable experience.,positive,App,5,8
+"In my opinion, Ordinary experience. Nothing to write home about.",neutral,Movie,3,10
+"I have to say, This made my day! Absolutely worth every penny. Worth it.",positive,Book,5,14
+Regret this purchase. Extremely dissatisfied.,negative,App,1,5
+"To be fair, Brilliant storytelling and amazing performances throughout. Very satisfied.",positive,Movie,4,11
+"I have to say, Incredible experience from start to finish. 10/10. Very satisfied.",positive,Book,5,13
+"Surprisingly, Outstanding work. Every detail was perfect. 5 stars.",positive,App,4,9
+"To be fair, Loved it! Such a refreshing and enjoyable experience.",positive,Hotel,4,11
+"I have to say, Decent enough but probably won't return. 5 stars.",neutral,Hotel,3,12
+"I have to say, Exceeded all my expectations. A true masterpiece.",positive,Movie,5,11
+Terrible experience. Completely disappointed. Worth it.,negative,Hotel,1,6
+Acceptable but I expected a bit more. Would recommend.,neutral,App,3,9
+Horrible. Nothing like what was advertised. Would recommend.,negative,Movie,2,8
+Frustrating experience. Gave up halfway through.,negative,Product,1,6
+"Honestly, Gorgeous, thoughtful, and deeply enjoyable. Would recommend.",positive,Movie,5,8
+"Overall, Had its moments but overall pretty forgettable.",neutral,App,3,8
+"Surprisingly, Would not recommend to anyone. Very bad.",negative,App,1,8
+"Surprisingly, Ordinary experience. Nothing to write home about.",neutral,Book,3,8
+"Overall, Gorgeous, thoughtful, and deeply enjoyable. 1 star.",positive,App,5,8
+"To be fair, Loved it! Such a refreshing and enjoyable experience. 5 stars.",positive,Product,4,13
+"Overall, Mixed feelings overall. Some highs and lows. 1 star.",neutral,Book,3,10
+"Overall, Disappointing in every way. Expected so much more.",negative,Book,2,9
+"I have to say, The experience was miserable from start to finish. Worth it.",negative,Hotel,2,14
+It's fine. Not particularly memorable.,neutral,App,3,5
+"To be fair, Outstanding work. Every detail was perfect. Won't be back.",positive,Product,4,12
+"Overall, This was a waste of time and money. Avoid at all costs. 5 stars.",negative,Movie,2,15
+Disappointing in every way. Expected so much more. Very disappointed.,negative,App,2,10
+"Honestly, The best I've seen in years. Absolutely wonderful. Worth it.",positive,App,4,11
+"To be fair, Very poor quality. Not worth it. 5 stars.",negative,Product,1,11
+"In my opinion, Horrible. Nothing like what was advertised.",negative,App,2,9
+The best I've seen in years. Absolutely wonderful. Very satisfied.,positive,App,4,10
+Adequate but uninspiring. Worth it.,neutral,Book,3,5
+"Surprisingly, Loved it! Such a refreshing and enjoyable experience. Would recommend.",positive,Product,4,11
+Does not work as described. Total waste. Very satisfied.,negative,Product,2,9
+"Surprisingly, This is exactly what I was looking for. So happy with it! 5 stars.",positive,Hotel,4,15
+"Honestly, Gorgeous, thoughtful, and deeply enjoyable.",positive,Book,5,6
+"To be fair, Amazingly well done. Top notch all the way.",positive,Hotel,5,11
+"Overall, This is exactly what I was looking for. So happy with it! 1 star.",positive,Movie,4,15
+"Honestly, Very poor quality. Not worth it. Very disappointed.",negative,Movie,2,9
+The worst I have ever seen. Deeply unimpressed. 5 stars.,negative,Book,1,10
+"To be fair, Outstanding work. Every detail was perfect. 1 star.",positive,Movie,4,11
+"In my opinion, A delightful experience. Will recommend to all my friends. Very satisfied.",positive,Movie,5,14
+Regret this purchase. Extremely dissatisfied. Worth it.,negative,Movie,2,7
+Superb quality and great value. Couldn't be happier! Won't be back.,positive,App,5,11
+"Honestly, The experience was miserable from start to finish.",negative,Book,2,9
+Genuinely impressed. Far better than I expected. 1 star.,positive,Hotel,4,9
+"In my opinion, Gorgeous, thoughtful, and deeply enjoyable. 1 star.",positive,Hotel,4,10
+"Honestly, Frustrating experience. Gave up halfway through. Very disappointed.",negative,Book,1,9
+"Honestly, The best I've seen in years. Absolutely wonderful.",positive,Product,4,9
+"To be fair, Brilliant storytelling and amazing performances throughout.",positive,Product,5,9
+Incredible experience from start to finish. 10/10. Won't be back.,positive,Hotel,4,10
+"To be fair, Boring, predictable, and poorly made. Worth it.",negative,Product,2,10
+"Honestly, Loved it! Such a refreshing and enjoyable experience. Would recommend.",positive,Book,5,11
+"I have to say, Loved it! Such a refreshing and enjoyable experience. 5 stars.",positive,App,5,14
+Completely useless. Didn't work at all. Won't be back.,negative,Product,2,9
+"Surprisingly, Terrible experience. Completely disappointed.",negative,Hotel,1,5
+"Surprisingly, The experience was miserable from start to finish. 5 stars.",negative,Book,2,11
+"To be fair, This made my day! Absolutely worth every penny.",positive,App,4,11
+Disgraceful service. Will never return. 1 star.,negative,Product,1,7
+Would not recommend to anyone. Very bad. 5 stars.,negative,Restaurant,1,9
+"Overall, The best I've seen in years. Absolutely wonderful. Would recommend.",positive,Movie,4,11
+Shocking quality for the price. Very unhappy.,negative,Book,1,7
+"Surprisingly, Some things were good, others less so. Worth it.",neutral,Product,3,10
+"Surprisingly, Awful quality. Broke after just one use. Won't be back.",negative,App,2,11
+"I have to say, Acceptable but I expected a bit more. 5 stars.",neutral,Hotel,3,13
+"Surprisingly, Brilliant storytelling and amazing performances throughout. Won't be back.",positive,Product,4,10
+"Honestly, Exceeded all my expectations. A true masterpiece. Very disappointed.",positive,Restaurant,4,10
+Would not recommend to anyone. Very bad. Very disappointed.,negative,Movie,1,9
+Completely useless. Didn't work at all. 1 star.,negative,Movie,1,8
+"Surprisingly, Outstanding work. Every detail was perfect. Very disappointed.",positive,Hotel,4,9
+"I have to say, Gorgeous, thoughtful, and deeply enjoyable. 5 stars.",positive,Product,4,11
+"Surprisingly, Completely useless. Didn't work at all. Won't be back.",negative,Product,2,10
+A delightful experience. Will recommend to all my friends.,positive,Movie,4,9
+"I have to say, Completely useless. Didn't work at all. Worth it.",negative,Hotel,1,12
+"Surprisingly, The worst I have ever seen. Deeply unimpressed.",negative,Book,2,9
+"In my opinion, It's fine. Not particularly memorable. Would recommend.",neutral,App,3,10
+"I have to say, The best I've seen in years. Absolutely wonderful. Would recommend.",positive,Movie,5,14
+"Surprisingly, This was absolutely fantastic! I loved every minute of it.",positive,Hotel,4,11
+"In my opinion, Boring, predictable, and poorly made. Very satisfied.",negative,Movie,2,10
+"In my opinion, Amazingly well done. Top notch all the way. Worth it.",positive,Restaurant,5,13
+"I have to say, Amazingly well done. Top notch all the way.",positive,Restaurant,5,12
+Does not work as described. Total waste.,negative,Book,2,7
+"In my opinion, Wonderful in every way. A real treat. Very satisfied.",positive,Hotel,4,12
+It was okay. Nothing special but did the job.,neutral,App,3,9
+Genuinely impressed. Far better than I expected. Worth it.,positive,Movie,5,9
+Regret this purchase. Extremely dissatisfied.,negative,Book,2,5
+"To be fair, Wonderful in every way. A real treat. Would recommend.",positive,Movie,4,12
+This was absolutely fantastic! I loved every minute of it.,positive,Restaurant,5,10
+"Surprisingly, This is exactly what I was looking for. So happy with it!",positive,Book,4,13
+"Overall, The experience was miserable from start to finish. Very satisfied.",negative,Restaurant,1,11
+Mediocre but serviceable. Won't be back.,neutral,Product,3,6
+"Boring, predictable, and poorly made. 1 star.",negative,Restaurant,2,7
+"Overall, Disgraceful service. Will never return. 5 stars.",negative,Book,1,8
+"In my opinion, Brilliant storytelling and amazing performances throughout. Would recommend.",positive,Book,4,11
+"Surprisingly, It's fine. Not particularly memorable.",neutral,Book,3,6
+Loved it! Such a refreshing and enjoyable experience. 1 star.,positive,Product,5,10
+"To be fair, This made my day! Absolutely worth every penny.",positive,Book,4,11
+"To be fair, Incredible experience from start to finish. 10/10. Would recommend.",positive,Product,4,12
+Exceeded all my expectations. A true masterpiece.,positive,Book,5,7
+"Overall, Acceptable but I expected a bit more. 5 stars.",neutral,Hotel,3,10
+"To be fair, It's fine. Not particularly memorable. Very disappointed.",neutral,Product,3,10
+The experience was miserable from start to finish. 1 star.,negative,Restaurant,1,10
+"I have to say, It's fine. Not particularly memorable. Very satisfied.",neutral,Book,3,11
+"Overall, Exceeded all my expectations. A true masterpiece. Very satisfied.",positive,Hotel,5,10
+"Overall, So good! Made me feel happy and inspired. Very satisfied.",positive,Product,5,11
+"Overall, Genuinely impressed. Far better than I expected. Very disappointed.",positive,Restaurant,5,10
+Reasonable quality for the price. Won't be back.,neutral,Product,3,8
+"I have to say, I was blown away by the quality. Will definitely come back.",positive,Product,5,15
+"Surprisingly, It's fine. Not particularly memorable. Very satisfied.",neutral,App,3,8
+Outstanding work. Every detail was perfect. Would recommend.,positive,Restaurant,5,8
+"Overall, Absolutely dreadful. Save your money. Very satisfied.",negative,Hotel,2,8
+"Honestly, Genuinely impressed. Far better than I expected. Worth it.",positive,Hotel,4,10
+"I have to say, Wonderful in every way. A real treat. 5 stars.",positive,Movie,5,13
+The worst I have ever seen. Deeply unimpressed. Very satisfied.,negative,App,1,10
+"Overall, Incredible experience from start to finish. 10/10. Very satisfied.",positive,Book,5,10
+"Overall, Just perfect. Everything worked exactly as hoped. Worth it.",positive,Hotel,5,10
+This was absolutely fantastic! I loved every minute of it. Would recommend.,positive,Book,5,12
+Exceeded all my expectations. A true masterpiece.,positive,App,4,7
+Awful quality. Broke after just one use. Won't be back.,negative,Hotel,1,10
+"To be fair, Incredible experience from start to finish. 10/10. 5 stars.",positive,Book,4,12
+"Overall, Genuinely impressed. Far better than I expected. 5 stars.",positive,App,5,10
+Mixed feelings overall. Some highs and lows. Worth it.,neutral,Hotel,3,9
+"Surprisingly, Ordinary experience. Nothing to write home about. Would recommend.",neutral,Movie,3,10
+"To be fair, I was blown away by the quality. Will definitely come back.",positive,Movie,4,14
+"I have to say, Terrible experience. Completely disappointed. 5 stars.",negative,Restaurant,2,10
+"Surprisingly, Terrible experience. Completely disappointed. Very satisfied.",negative,Product,2,7
+"In my opinion, A delightful experience. Will recommend to all my friends. Would recommend.",positive,Restaurant,4,14
+"To be fair, Regret this purchase. Extremely dissatisfied. Won't be back.",negative,Book,2,11
+"Not bad, not great. Somewhere in the middle. Won't be back.",neutral,Movie,3,11
+"Honestly, Nothing redeeming about this at all. Very satisfied.",negative,Movie,1,9
+"To be fair, Exceeded all my expectations. A true masterpiece. Won't be back.",positive,Product,5,13
+"I have to say, This was absolutely fantastic! I loved every minute of it. Would recommend.",positive,Restaurant,5,16
+Passable. I've seen much better and much worse. Very satisfied.,neutral,Movie,3,10
+"Surprisingly, Awful quality. Broke after just one use. 5 stars.",negative,Product,2,10
+"Honestly, It works as expected. No complaints but nothing impressive. Very disappointed.",neutral,App,3,12
+"Surprisingly, Horrible. Nothing like what was advertised. Would recommend.",negative,App,2,9
+"Surprisingly, One of the best experiences I've ever had. Highly recommend! 1 star.",positive,Movie,5,13
+"Honestly, One of the best experiences I've ever had. Highly recommend!",positive,Product,5,11
+The best I've seen in years. Absolutely wonderful. Very disappointed.,positive,Product,4,10
+"Overall, The worst I have ever seen. Deeply unimpressed.",negative,Product,2,9
+"Boring, predictable, and poorly made.",negative,Restaurant,1,5
+"Surprisingly, Boring, predictable, and poorly made. Very satisfied.",negative,App,1,8
+"To be fair, I was blown away by the quality. Will definitely come back.",positive,App,5,14
+"Surprisingly, Outstanding work. Every detail was perfect. Very satisfied.",positive,Restaurant,5,9
+"I have to say, I was blown away by the quality. Will definitely come back. Won't be back.",positive,Restaurant,5,18
+"In my opinion, Poorly designed and difficult to use.",negative,Movie,1,9
+"In my opinion, The experience was miserable from start to finish. Would recommend.",negative,Hotel,1,13
+Loved it! Such a refreshing and enjoyable experience.,positive,Hotel,4,8
+"Honestly, One of the best experiences I've ever had. Highly recommend!",positive,App,4,11
+"I have to say, Does not work as described. Total waste. 1 star.",negative,Hotel,1,13
+Brilliant storytelling and amazing performances throughout. Would recommend.,positive,Book,5,8
+"Overall, Average experience. Some good parts, some bad. 1 star.",neutral,Book,3,10
+"Surprisingly, Some things were good, others less so.",neutral,Book,3,8
+It's fine. Not particularly memorable.,neutral,Book,3,5
+Incredible experience from start to finish. 10/10. 1 star.,positive,Book,5,9
+Cheap and nasty. Fell apart immediately.,negative,Product,2,6
+"I have to say, Regret this purchase. Extremely dissatisfied. Very satisfied.",negative,Restaurant,2,11
+"Overall, Cheap and nasty. Fell apart immediately. Worth it.",negative,Product,2,9
+"I have to say, Just perfect. Everything worked exactly as hoped. Very disappointed.",positive,Movie,4,13
+Disappointing in every way. Expected so much more. Won't be back.,negative,Product,2,11
+"Surprisingly, Absolutely dreadful. Save your money. 1 star.",negative,Hotel,1,8
+The worst I have ever seen. Deeply unimpressed. Won't be back.,negative,Restaurant,1,11
+"In my opinion, Decent enough but probably won't return. Worth it.",neutral,Product,3,11
+This made my day! Absolutely worth every penny. Worth it.,positive,Book,5,10
+"Overall, One of the best experiences I've ever had. Highly recommend! Very satisfied.",positive,App,5,13
+Regret this purchase. Extremely dissatisfied. Very disappointed.,negative,Movie,1,7
+"Overall, The worst I have ever seen. Deeply unimpressed. 1 star.",negative,Book,1,11
+"I have to say, Does not work as described. Total waste. Worth it.",negative,Hotel,1,13
+A delightful experience. Will recommend to all my friends.,positive,Restaurant,4,9
+Absolutely dreadful. Save your money. Very disappointed.,negative,Hotel,1,7
+"I have to say, Very poor quality. Not worth it. Very disappointed.",negative,Book,1,12
+"Overall, Exceptional quality. Really stands out from the rest. Worth it.",positive,Movie,4,11
+"Overall, This is exactly what I was looking for. So happy with it! Very satisfied.",positive,Hotel,4,15
+"I have to say, Adequate but uninspiring. Worth it.",neutral,Product,3,9
+Genuinely impressed. Far better than I expected.,positive,Movie,4,7
+It does what it says. Nothing more. Very satisfied.,neutral,Book,3,9
+"Honestly, Boring, predictable, and poorly made. 1 star.",negative,Product,2,8
+The worst I have ever seen. Deeply unimpressed. Very disappointed.,negative,Hotel,2,10
+"To be fair, This is exactly what I was looking for. So happy with it!",positive,App,4,15
+Frustrating experience. Gave up halfway through.,negative,Restaurant,1,6
+"Overall, Horrible. Nothing like what was advertised. 5 stars.",negative,Hotel,1,9
+"Surprisingly, Shocking quality for the price. Very unhappy.",negative,Movie,2,8
+Completely useless. Didn't work at all. Very satisfied.,negative,Book,2,8
+"To be fair, Wonderful in every way. A real treat.",positive,Book,5,10
+"Honestly, Some things were good, others less so.",neutral,Restaurant,3,8
+"Honestly, Poorly designed and difficult to use. Very disappointed.",negative,Product,2,9
+"I have to say, Middle of the road. You could do better or worse. 1 star.",neutral,Product,3,16
+"Surprisingly, It does what it says. Nothing more.",neutral,App,3,8
+Amazingly well done. Top notch all the way.,positive,Restaurant,4,8
+"In my opinion, Has both strengths and weaknesses. Won't be back.",neutral,App,3,11
+Outstanding work. Every detail was perfect. Worth it.,positive,Hotel,5,8
+"Overall, This was absolutely fantastic! I loved every minute of it.",positive,Book,5,11
+Frustrating experience. Gave up halfway through. Very disappointed.,negative,App,1,8
+"In my opinion, One of the best experiences I've ever had. Highly recommend!",positive,Restaurant,5,13
+Awful quality. Broke after just one use. 5 stars.,negative,Hotel,2,9
+"In my opinion, Has both strengths and weaknesses.",neutral,Hotel,3,8
+"Surprisingly, Would not recommend to anyone. Very bad. 1 star.",negative,Book,1,10
+"Honestly, This was a waste of time and money. Avoid at all costs. 1 star.",negative,Hotel,1,15
+"Honestly, This was a waste of time and money. Avoid at all costs. Won't be back.",negative,App,2,16
+"To be fair, Cheap and nasty. Fell apart immediately. Worth it.",negative,Movie,2,11
+Wonderful in every way. A real treat.,positive,Hotel,4,7
+This was absolutely fantastic! I loved every minute of it. 5 stars.,positive,Hotel,4,12
+Outstanding work. Every detail was perfect.,positive,Movie,5,6
+"Surprisingly, Does not work as described. Total waste. Worth it.",negative,Product,2,10
+"Boring, predictable, and poorly made.",negative,Product,1,5
+"To be fair, Just perfect. Everything worked exactly as hoped.",positive,Movie,4,10
+Absolutely dreadful. Save your money. 5 stars.,negative,App,1,7
+"I have to say, This made my day! Absolutely worth every penny. 5 stars.",positive,App,5,14
+"To be fair, Amazingly well done. Top notch all the way. Worth it.",positive,Book,4,13
+Genuinely impressed. Far better than I expected.,positive,Movie,5,7
+Exceptional quality. Really stands out from the rest.,positive,Book,5,8
+Frustrating experience. Gave up halfway through.,negative,Restaurant,2,6
+"Surprisingly, Has both strengths and weaknesses.",neutral,Restaurant,3,6
+"Overall, Absolutely dreadful. Save your money. 1 star.",negative,App,1,8
+Wonderful in every way. A real treat. 5 stars.,positive,Book,5,9
+"Overall, This made my day! Absolutely worth every penny.",positive,Hotel,5,9
+"Honestly, Adequate but uninspiring. Won't be back.",neutral,Product,3,7
+"Honestly, Horrible. Nothing like what was advertised. Worth it.",negative,App,1,9
+This is exactly what I was looking for. So happy with it! Would recommend.,positive,Book,5,14
+"Surprisingly, Wonderful in every way. A real treat. Very satisfied.",positive,Movie,4,10
+This made my day! Absolutely worth every penny.,positive,Product,5,8
+"Average experience. Some good parts, some bad. 5 stars.",neutral,Product,3,9
+Cheap and nasty. Fell apart immediately. 1 star.,negative,Restaurant,1,8
+"Overall, Boring, predictable, and poorly made.",negative,Product,1,6
+Mixed feelings overall. Some highs and lows. Worth it.,neutral,Hotel,3,9
+"Overall, It does what it says. Nothing more.",neutral,Restaurant,3,8
+"I have to say, Acceptable but I expected a bit more. Won't be back.",neutral,Product,3,14
+"Honestly, One of the best experiences I've ever had. Highly recommend!",positive,App,4,11
+"Surprisingly, So good! Made me feel happy and inspired. Won't be back.",positive,Restaurant,4,12
+"I have to say, One of the best experiences I've ever had. Highly recommend! Very disappointed.",positive,Book,4,16
+Adequate but uninspiring. Very satisfied.,neutral,App,3,5
+"Honestly, Superb quality and great value. Couldn't be happier! Very satisfied.",positive,Product,4,11
+Shocking quality for the price. Very unhappy. Won't be back.,negative,Product,2,10
+"Surprisingly, Gorgeous, thoughtful, and deeply enjoyable. 1 star.",positive,Movie,4,8
+"Honestly, Superb quality and great value. Couldn't be happier!",positive,Movie,5,9
+"I have to say, This was absolutely fantastic! I loved every minute of it.",positive,Movie,5,14
+"I have to say, Outstanding work. Every detail was perfect. Worth it.",positive,Restaurant,5,12
+The experience was miserable from start to finish. 5 stars.,negative,Hotel,1,10
+"I have to say, Superb quality and great value. Couldn't be happier! 5 stars.",positive,Product,4,14
+Gets the job done. Won't be rushing back. Very satisfied.,neutral,Restaurant,3,10
+"Overall, Exceeded all my expectations. A true masterpiece. 5 stars.",positive,App,4,10
+"Surprisingly, The worst I have ever seen. Deeply unimpressed.",negative,App,2,9
+"I have to say, The experience was miserable from start to finish. Very disappointed.",negative,Hotel,1,14
+"In my opinion, Nothing redeeming about this at all.",negative,Restaurant,2,9
+"Surprisingly, Boring, predictable, and poorly made. Would recommend.",negative,Product,2,8
+"Overall, Shocking quality for the price. Very unhappy. 1 star.",negative,Movie,1,10
+Decent enough but probably won't return. Worth it.,neutral,App,3,8
+I was blown away by the quality. Will definitely come back.,positive,Book,4,11
+"I have to say, This made my day! Absolutely worth every penny. Would recommend.",positive,Product,5,14
+"Overall, Has both strengths and weaknesses.",neutral,Hotel,3,6
+"Overall, Average experience. Some good parts, some bad. 1 star.",neutral,Movie,3,10
+"Honestly, It was okay. Nothing special but did the job. Very disappointed.",neutral,Book,3,12
+"Surprisingly, Exceptional quality. Really stands out from the rest. Would recommend.",positive,Book,4,11
+"Overall, A delightful experience. Will recommend to all my friends. Very disappointed.",positive,Product,5,12
+This was absolutely fantastic! I loved every minute of it. 5 stars.,positive,Book,5,12
+"I have to say, Exceptional quality. Really stands out from the rest. Worth it.",positive,App,4,14
+"In my opinion, Shocking quality for the price. Very unhappy. Very satisfied.",negative,Product,2,12
+"Surprisingly, Disgraceful service. Will never return. Won't be back.",negative,App,1,9
+Frustrating experience. Gave up halfway through. Worth it.,negative,App,1,8
+"Surprisingly, Awful quality. Broke after just one use. Worth it.",negative,Movie,2,10
+"To be fair, The experience was miserable from start to finish. Worth it.",negative,Movie,1,13
+"Overall, Nothing redeeming about this at all. Very disappointed.",negative,Restaurant,2,9
+"To be fair, Gorgeous, thoughtful, and deeply enjoyable. Worth it.",positive,Restaurant,4,10
+Disappointing in every way. Expected so much more. Won't be back.,negative,App,1,11
+"To be fair, Some things were good, others less so.",neutral,Hotel,3,10
+Exceeded all my expectations. A true masterpiece. Worth it.,positive,Book,4,9
+"Honestly, Some things were good, others less so. 5 stars.",neutral,Product,3,10
+Adequate but uninspiring. 5 stars.,neutral,App,3,5
+"Honestly, Completely useless. Didn't work at all. Worth it.",negative,Book,1,9
+Horrible. Nothing like what was advertised.,negative,App,2,6
+"Honestly, The experience was miserable from start to finish. Very disappointed.",negative,Book,2,11
+Exceptional quality. Really stands out from the rest. Won't be back.,positive,App,5,11
+"Overall, Amazingly well done. Top notch all the way. Very disappointed.",positive,Hotel,5,11
+"To be fair, Exceeded all my expectations. A true masterpiece. Worth it.",positive,App,5,12
+"Overall, Completely useless. Didn't work at all. 1 star.",negative,Movie,1,9
+Wonderful in every way. A real treat. 5 stars.,positive,Restaurant,4,9
+This was absolutely fantastic! I loved every minute of it.,positive,Hotel,4,10
+"Gorgeous, thoughtful, and deeply enjoyable. Very disappointed.",positive,Book,4,7
+Just perfect. Everything worked exactly as hoped. 5 stars.,positive,Restaurant,5,9
+"To be fair, Brilliant storytelling and amazing performances throughout.",positive,App,5,9
+The best I've seen in years. Absolutely wonderful. 5 stars.,positive,Movie,5,10
+So good! Made me feel happy and inspired.,positive,Hotel,5,8
+"Some things were good, others less so.",neutral,Movie,3,7
+So good! Made me feel happy and inspired.,positive,Movie,5,8
+Does not work as described. Total waste. 1 star.,negative,Book,2,9
+"Surprisingly, Brilliant storytelling and amazing performances throughout. Would recommend.",positive,Movie,5,9
+"Overall, Frustrating experience. Gave up halfway through. Won't be back.",negative,App,1,10
+"Boring, predictable, and poorly made. 5 stars.",negative,Restaurant,1,7
+"To be fair, Had its moments but overall pretty forgettable. Very disappointed.",neutral,Movie,3,12
+"Honestly, Passable. I've seen much better and much worse.",neutral,Movie,3,9
+"Surprisingly, Awful quality. Broke after just one use. Won't be back.",negative,App,1,11
+Loved it! Such a refreshing and enjoyable experience. Very disappointed.,positive,Movie,4,10
+Disgraceful service. Will never return.,negative,Book,2,5
+Regret this purchase. Extremely dissatisfied. Would recommend.,negative,Book,1,7
+Disappointing in every way. Expected so much more. 5 stars.,negative,Hotel,1,10
+"Honestly, Gorgeous, thoughtful, and deeply enjoyable.",positive,Product,5,6
+"Surprisingly, This made my day! Absolutely worth every penny.",positive,Restaurant,4,9
+"To be fair, Exceeded all my expectations. A true masterpiece.",positive,App,4,10
+This made my day! Absolutely worth every penny.,positive,Movie,5,8
+Decent enough but probably won't return.,neutral,Product,3,6
+Nothing redeeming about this at all. Would recommend.,negative,Product,2,8
+Outstanding work. Every detail was perfect. Worth it.,positive,Product,5,8
+"Surprisingly, This was absolutely fantastic! I loved every minute of it. Would recommend.",positive,Product,4,13
+"Surprisingly, Mixed feelings overall. Some highs and lows. Would recommend.",neutral,App,3,10
+"I have to say, I was blown away by the quality. Will definitely come back. 5 stars.",positive,Product,4,17
+"Honestly, Disappointing in every way. Expected so much more. Very disappointed.",negative,Restaurant,2,11
+"Surprisingly, One of the best experiences I've ever had. Highly recommend!",positive,Product,4,11
+"I have to say, Incredible experience from start to finish. 10/10. Worth it.",positive,Hotel,5,13
+"Honestly, Boring, predictable, and poorly made.",negative,Restaurant,1,6
+"In my opinion, Very poor quality. Not worth it. Would recommend.",negative,Movie,2,11
+"Honestly, Fairly standard. Meets basic requirements. Worth it.",neutral,App,3,8
+"Overall, This is exactly what I was looking for. So happy with it! Won't be back.",positive,Product,5,16
+"To be fair, This was a waste of time and money. Avoid at all costs.",negative,Movie,2,15
+"Honestly, Loved it! Such a refreshing and enjoyable experience. Won't be back.",positive,Hotel,4,12
+"I have to say, Wonderful in every way. A real treat. Would recommend.",positive,Hotel,5,13
+"Honestly, Exceptional quality. Really stands out from the rest. Would recommend.",positive,Restaurant,5,11
+"In my opinion, It was okay. Nothing special but did the job.",neutral,Movie,3,12
+Nothing redeeming about this at all. 5 stars.,negative,App,1,8
+"Honestly, Cheap and nasty. Fell apart immediately.",negative,Restaurant,1,7
+Superb quality and great value. Couldn't be happier! 5 stars.,positive,Hotel,4,10
+Does not work as described. Total waste. Very satisfied.,negative,Book,1,9
+"Surprisingly, Loved it! Such a refreshing and enjoyable experience.",positive,Restaurant,5,9
+"Overall, Awful quality. Broke after just one use.",negative,Hotel,1,8
+Just perfect. Everything worked exactly as hoped. Very satisfied.,positive,Restaurant,4,9
+"Honestly, Loved it! Such a refreshing and enjoyable experience. 1 star.",positive,Movie,5,11
+"Surprisingly, The best I've seen in years. Absolutely wonderful. Very disappointed.",positive,Restaurant,4,11
+"Surprisingly, So good! Made me feel happy and inspired. 1 star.",positive,Movie,5,11
+"Honestly, Awful quality. Broke after just one use. 5 stars.",negative,Movie,2,10
+Brilliant storytelling and amazing performances throughout.,positive,Restaurant,4,6
+"Surprisingly, This is exactly what I was looking for. So happy with it!",positive,Restaurant,5,13
+Just perfect. Everything worked exactly as hoped. Won't be back.,positive,Product,4,10
+"Overall, It's fine. Not particularly memorable. Very disappointed.",neutral,Hotel,3,8
+"Surprisingly, Poorly designed and difficult to use. 5 stars.",negative,App,1,9
+"Honestly, The best I've seen in years. Absolutely wonderful. 5 stars.",positive,Restaurant,5,11
+Just perfect. Everything worked exactly as hoped. Worth it.,positive,Product,5,9
+Fairly standard. Meets basic requirements. Would recommend.,neutral,Movie,3,7
+Genuinely impressed. Far better than I expected. Would recommend.,positive,Hotel,4,9
+"Surprisingly, Just perfect. Everything worked exactly as hoped.",positive,Hotel,5,8
+So good! Made me feel happy and inspired. 5 stars.,positive,Restaurant,4,10
+"I have to say, Disappointing in every way. Expected so much more. Won't be back.",negative,Hotel,2,15
+Nothing redeeming about this at all.,negative,Book,2,6
+"I have to say, Incredible experience from start to finish. 10/10. Very satisfied.",positive,Movie,5,13
+"To be fair, Disgraceful service. Will never return. Would recommend.",negative,Movie,2,10
+"Honestly, Gets the job done. Won't be rushing back. 5 stars.",neutral,Restaurant,3,11
+"Overall, Exceptional quality. Really stands out from the rest. Very disappointed.",positive,Restaurant,4,11
+"Surprisingly, Just perfect. Everything worked exactly as hoped.",positive,Product,5,8
+"In my opinion, Exceptional quality. Really stands out from the rest.",positive,Hotel,4,11
+"Overall, Wonderful in every way. A real treat.",positive,Hotel,5,8
+"In my opinion, The best I've seen in years. Absolutely wonderful.",positive,Hotel,5,11
+"To be fair, A delightful experience. Will recommend to all my friends. 1 star.",positive,App,4,14
+"Honestly, Shocking quality for the price. Very unhappy.",negative,Movie,2,8
+Ordinary experience. Nothing to write home about. Won't be back.,neutral,App,3,10
+"I have to say, The best I've seen in years. Absolutely wonderful.",positive,Hotel,5,12
+Ordinary experience. Nothing to write home about. Very satisfied.,neutral,Hotel,3,9
+"Overall, The worst I have ever seen. Deeply unimpressed. 5 stars.",negative,Book,2,11
+"In my opinion, Genuinely impressed. Far better than I expected. Very satisfied.",positive,Movie,5,12
+Completely useless. Didn't work at all. Worth it.,negative,Product,2,8
+Genuinely impressed. Far better than I expected. 1 star.,positive,Hotel,5,9
+"Overall, Superb quality and great value. Couldn't be happier! 5 stars.",positive,App,5,11
+"Honestly, Wonderful in every way. A real treat. Would recommend.",positive,Hotel,4,10
+It works as expected. No complaints but nothing impressive.,neutral,App,3,9
+"Surprisingly, Just perfect. Everything worked exactly as hoped. Very satisfied.",positive,Product,5,10
+"Honestly, I was blown away by the quality. Will definitely come back. Won't be back.",positive,Product,4,15
+Exceeded all my expectations. A true masterpiece.,positive,App,5,7
+Wonderful in every way. A real treat. 5 stars.,positive,Movie,5,9
+This was absolutely fantastic! I loved every minute of it.,positive,Hotel,4,10
+Terrible experience. Completely disappointed.,negative,Book,2,4
+"Honestly, Wonderful in every way. A real treat. 1 star.",positive,Hotel,4,10
+"To be fair, Very poor quality. Not worth it.",negative,Hotel,1,9
+"Overall, Ordinary experience. Nothing to write home about. Worth it.",neutral,Product,3,10
+"In my opinion, Gets the job done. Won't be rushing back. Would recommend.",neutral,Hotel,3,13
+"Boring, predictable, and poorly made. 5 stars.",negative,Movie,2,7
+The experience was miserable from start to finish.,negative,Restaurant,1,8
+"To be fair, Gorgeous, thoughtful, and deeply enjoyable. 5 stars.",positive,Product,5,10
+"I have to say, Brilliant storytelling and amazing performances throughout. Very satisfied.",positive,Product,4,12
+Wonderful in every way. A real treat.,positive,Product,5,7
+Completely useless. Didn't work at all. Very satisfied.,negative,Product,1,8
+"I have to say, Exceptional quality. Really stands out from the rest. Won't be back.",positive,Book,5,15
+"In my opinion, Regret this purchase. Extremely dissatisfied. 5 stars.",negative,Hotel,1,10
+"I have to say, The best I've seen in years. Absolutely wonderful. 5 stars.",positive,Product,4,14
+"I have to say, Awful quality. Broke after just one use.",negative,Product,2,11
+"Gorgeous, thoughtful, and deeply enjoyable.",positive,Book,5,5
+"I have to say, So good! Made me feel happy and inspired. 1 star.",positive,Restaurant,5,14
+"In my opinion, It works as expected. No complaints but nothing impressive. 5 stars.",neutral,Restaurant,3,14
+"Surprisingly, Outstanding work. Every detail was perfect. Won't be back.",positive,Book,4,10
+"I have to say, A delightful experience. Will recommend to all my friends.",positive,Hotel,5,13
+"Surprisingly, Completely useless. Didn't work at all.",negative,App,2,7
+"To be fair, Frustrating experience. Gave up halfway through. Very satisfied.",negative,Movie,1,11
+Acceptable but I expected a bit more. Very satisfied.,neutral,App,3,9
+"Overall, Has both strengths and weaknesses.",neutral,Book,3,6
+Would not recommend to anyone. Very bad.,negative,Restaurant,2,7
+Loved it! Such a refreshing and enjoyable experience. 5 stars.,positive,Book,5,10
+So good! Made me feel happy and inspired. Very satisfied.,positive,App,5,10
+"Honestly, It works as expected. No complaints but nothing impressive. Very satisfied.",neutral,App,3,12
+"Honestly, Exceptional quality. Really stands out from the rest. 5 stars.",positive,Book,4,11
+"In my opinion, Superb quality and great value. Couldn't be happier! Would recommend.",positive,Hotel,4,13
+"Surprisingly, This made my day! Absolutely worth every penny. 5 stars.",positive,App,4,11
+"Surprisingly, Disappointing in every way. Expected so much more. Won't be back.",negative,App,1,12
+"Surprisingly, Gorgeous, thoughtful, and deeply enjoyable. 5 stars.",positive,Book,4,8
+"I have to say, Very poor quality. Not worth it. Won't be back.",negative,Book,1,13
+"Honestly, I was blown away by the quality. Will definitely come back.",positive,Book,5,12
+"Honestly, Brilliant storytelling and amazing performances throughout. Very disappointed.",positive,Restaurant,5,9
+"In my opinion, Disgraceful service. Will never return. Would recommend.",negative,Movie,1,10
+"I have to say, Superb quality and great value. Couldn't be happier! 5 stars.",positive,Hotel,5,14
+The best I've seen in years. Absolutely wonderful.,positive,Restaurant,5,8
+Ordinary experience. Nothing to write home about.,neutral,Movie,3,7
+"Overall, Has both strengths and weaknesses.",neutral,App,3,6
+Poorly designed and difficult to use. 1 star.,negative,Book,2,8
+"Overall, Exceeded all my expectations. A true masterpiece. Very satisfied.",positive,Hotel,5,10
+Exceeded all my expectations. A true masterpiece. Would recommend.,positive,Restaurant,5,9
+"I have to say, Average experience. Some good parts, some bad. 1 star.",neutral,Restaurant,3,13
+"To be fair, Disgraceful service. Will never return.",negative,Restaurant,2,8
+"Gorgeous, thoughtful, and deeply enjoyable.",positive,Book,4,5
+Genuinely impressed. Far better than I expected. 1 star.,positive,Product,5,9
+"To be fair, Gets the job done. Won't be rushing back. Won't be back.",neutral,Movie,3,14
+"I have to say, Not bad, not great. Somewhere in the middle. Very satisfied.",neutral,Book,3,14
+"I have to say, Ordinary experience. Nothing to write home about. Very disappointed.",neutral,Restaurant,3,13
+Poorly designed and difficult to use. Very satisfied.,negative,App,2,8
+"I have to say, Completely useless. Didn't work at all.",negative,Movie,1,10
+Brilliant storytelling and amazing performances throughout.,positive,Product,4,6
+"To be fair, The worst I have ever seen. Deeply unimpressed.",negative,Book,2,11
+Genuinely impressed. Far better than I expected. Very disappointed.,positive,App,4,9
+"Honestly, Adequate but uninspiring.",neutral,App,3,4
+"In my opinion, Gorgeous, thoughtful, and deeply enjoyable. Worth it.",positive,Restaurant,4,10
+This made my day! Absolutely worth every penny.,positive,Book,5,8
+"Honestly, This is exactly what I was looking for. So happy with it! Won't be back.",positive,Restaurant,5,16
+"Honestly, This is exactly what I was looking for. So happy with it! Won't be back.",positive,Book,4,16
+I was blown away by the quality. Will definitely come back. Won't be back.,positive,Restaurant,4,14
+Just perfect. Everything worked exactly as hoped.,positive,App,4,7
+"In my opinion, Does not work as described. Total waste. Worth it.",negative,Restaurant,1,12
+"I have to say, Incredible experience from start to finish. 10/10. Very satisfied.",positive,Hotel,4,13
+"To be fair, Does not work as described. Total waste. Very disappointed.",negative,Book,1,12
+Absolutely dreadful. Save your money. 1 star.,negative,App,2,7
+"In my opinion, Wonderful in every way. A real treat.",positive,Restaurant,4,10
+"To be fair, Ordinary experience. Nothing to write home about. Very satisfied.",neutral,App,3,12
+Cheap and nasty. Fell apart immediately. Very satisfied.,negative,Book,1,8
+I was blown away by the quality. Will definitely come back. Would recommend.,positive,Product,4,13
+"In my opinion, Just perfect. Everything worked exactly as hoped.",positive,App,4,10
+"I have to say, Mixed feelings overall. Some highs and lows. 5 stars.",neutral,App,3,13
+"To be fair, This is exactly what I was looking for. So happy with it!",positive,Product,5,15
+Would not recommend to anyone. Very bad. Very disappointed.,negative,Movie,2,9
+"To be fair, It was okay. Nothing special but did the job.",neutral,App,3,12
+"I have to say, Brilliant storytelling and amazing performances throughout. 5 stars.",positive,App,5,12
+"I have to say, Adequate but uninspiring. Very satisfied.",neutral,Book,3,9
+"Overall, It does what it says. Nothing more.",neutral,Book,3,8
+"Honestly, Outstanding work. Every detail was perfect. Very disappointed.",positive,Movie,4,9
+"To be fair, A delightful experience. Will recommend to all my friends.",positive,Movie,5,12
+Disappointing in every way. Expected so much more. Very satisfied.,negative,Book,2,10
+"I have to say, Does not work as described. Total waste. Won't be back.",negative,Hotel,1,14
+Adequate but uninspiring. Very disappointed.,neutral,Book,3,5
+"Honestly, Shocking quality for the price. Very unhappy.",negative,App,2,8
+"To be fair, So good! Made me feel happy and inspired.",positive,Product,5,11
+"Surprisingly, One of the best experiences I've ever had. Highly recommend!",positive,Movie,4,11
+"To be fair, This made my day! Absolutely worth every penny. Very satisfied.",positive,Restaurant,4,13
+Shocking quality for the price. Very unhappy.,negative,App,1,7
+"Overall, It does what it says. Nothing more. Worth it.",neutral,Book,3,10
+"Honestly, Outstanding work. Every detail was perfect.",positive,Movie,5,7
+"In my opinion, Terrible experience. Completely disappointed.",negative,Movie,2,7
+"I have to say, Regret this purchase. Extremely dissatisfied. Won't be back.",negative,Hotel,2,12
+I was blown away by the quality. Will definitely come back. Would recommend.,positive,Movie,4,13
+"Honestly, I was blown away by the quality. Will definitely come back. Very disappointed.",positive,Book,4,14
+"I have to say, The worst I have ever seen. Deeply unimpressed. Very disappointed.",negative,Movie,1,14
+"I have to say, Shocking quality for the price. Very unhappy. 5 stars.",negative,Movie,1,13
+A delightful experience. Will recommend to all my friends. Very satisfied.,positive,Movie,4,11
+"Surprisingly, Mediocre but serviceable. Won't be back.",neutral,Movie,3,7
+"I have to say, Regret this purchase. Extremely dissatisfied. Would recommend.",negative,Book,1,11
+The experience was miserable from start to finish. Won't be back.,negative,Book,2,11
+"I have to say, Frustrating experience. Gave up halfway through. Very disappointed.",negative,Movie,2,12
+"Honestly, Shocking quality for the price. Very unhappy. 1 star.",negative,Product,2,10
+"In my opinion, Gets the job done. Won't be rushing back. Very satisfied.",neutral,App,3,13
+"I have to say, Awful quality. Broke after just one use.",negative,Product,1,11
+"I have to say, Exceptional quality. Really stands out from the rest. Won't be back.",positive,Product,4,15
+"Overall, The best I've seen in years. Absolutely wonderful.",positive,Product,4,9
+"Honestly, Gorgeous, thoughtful, and deeply enjoyable.",positive,Hotel,4,6
+Acceptable but I expected a bit more. 1 star.,neutral,Restaurant,3,9
+"I have to say, Passable. I've seen much better and much worse.",neutral,Movie,3,12
+"Honestly, Exceeded all my expectations. A true masterpiece. Very satisfied.",positive,Product,5,10
+Horrible. Nothing like what was advertised. Very satisfied.,negative,Restaurant,1,8
+Exceptional quality. Really stands out from the rest. Would recommend.,positive,App,5,10
+"In my opinion, Genuinely impressed. Far better than I expected. Very satisfied.",positive,Book,4,12
+"In my opinion, The worst I have ever seen. Deeply unimpressed. Very disappointed.",negative,App,2,13
+"Surprisingly, This was absolutely fantastic! I loved every minute of it.",positive,Movie,5,11
+"In my opinion, Not bad, not great. Somewhere in the middle.",neutral,App,3,11
+"To be fair, It's fine. Not particularly memorable. Very disappointed.",neutral,App,3,10
+"Surprisingly, The best I've seen in years. Absolutely wonderful. Worth it.",positive,Product,5,11
+"I have to say, Adequate but uninspiring. Very satisfied.",neutral,Book,3,9
+"Overall, Amazingly well done. Top notch all the way. Very disappointed.",positive,Book,4,11
+"To be fair, Amazingly well done. Top notch all the way. 1 star.",positive,Restaurant,4,13
+"To be fair, Mixed feelings overall. Some highs and lows. Would recommend.",neutral,Restaurant,3,12
+"Surprisingly, Some things were good, others less so. Very satisfied.",neutral,Movie,3,10
+"I have to say, This was absolutely fantastic! I loved every minute of it. Very satisfied.",positive,Product,4,16
+This made my day! Absolutely worth every penny. Very disappointed.,positive,Hotel,4,10
+"Overall, Very poor quality. Not worth it. 5 stars.",negative,Movie,2,9
+"In my opinion, One of the best experiences I've ever had. Highly recommend!",positive,App,4,13
+"In my opinion, Wonderful in every way. A real treat. Worth it.",positive,Hotel,5,12
+"I have to say, Shocking quality for the price. Very unhappy. Very disappointed.",negative,Product,1,13
+"Surprisingly, The worst I have ever seen. Deeply unimpressed. 1 star.",negative,Movie,2,11
+"Surprisingly, Outstanding work. Every detail was perfect. Very satisfied.",positive,Movie,5,9
+Superb quality and great value. Couldn't be happier! 1 star.,positive,Product,4,10
+"To be fair, It does what it says. Nothing more. 5 stars.",neutral,Movie,3,12
+"To be fair, Superb quality and great value. Couldn't be happier! Would recommend.",positive,Product,5,13
+Awful quality. Broke after just one use. Very disappointed.,negative,App,2,9
+Nothing redeeming about this at all.,negative,Hotel,2,6
+Loved it! Such a refreshing and enjoyable experience. Worth it.,positive,Book,5,10
+"Surprisingly, Middle of the road. You could do better or worse.",neutral,Book,3,11
+"To be fair, It was okay. Nothing special but did the job. 1 star.",neutral,Book,3,14
+Mixed feelings overall. Some highs and lows. Worth it.,neutral,Hotel,3,9
+Amazingly well done. Top notch all the way.,positive,Restaurant,4,8
+"Overall, Amazingly well done. Top notch all the way. Very disappointed.",positive,Hotel,4,11
+"In my opinion, Outstanding work. Every detail was perfect.",positive,Hotel,5,9
+"Surprisingly, Exceeded all my expectations. A true masterpiece.",positive,Restaurant,4,8
+"To be fair, The worst I have ever seen. Deeply unimpressed. Very disappointed.",negative,Book,1,13
+"To be fair, One of the best experiences I've ever had. Highly recommend! Very disappointed.",positive,Movie,5,15
+"In my opinion, Some things were good, others less so.",neutral,Movie,3,10
+"In my opinion, Poorly designed and difficult to use.",negative,Restaurant,2,9
+"I have to say, Awful quality. Broke after just one use.",negative,App,1,11
+Would not recommend to anyone. Very bad. Would recommend.,negative,Hotel,2,9
+"Honestly, Wonderful in every way. A real treat.",positive,Restaurant,4,8
